@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="67495d4b-679f-4ccf-92a9-75f1eec5dacc" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/AppiumDemo.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/accessibility.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/animation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/content.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/graphics.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/home.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/media.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/nfc.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/os.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/preference.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/text.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/ui_element.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screens/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/conftest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_accessibility.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_home.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="5" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000002061217383" />
+      <entry key="MS500" value="1.046014242244837" />
+      <entry key="S2" value="1.5410201487090878" />
+      <entry key="S5" value="2.429430493910669" />
+      <entry key="S10" value="3.7934839569981142" />
+      <entry key="S30" value="6.830430512669916" />
+      <entry key="S60" value="9.239319506696642" />
+      <entry key="M2" value="12.736747258683895" />
+      <entry key="M5" value="21.260235286414513" />
+      <entry key="M10" value="35.79281049048168" />
+      <entry key="M15" value="52.66734620129694" />
+      <entry key="M30" value="109.237424526786" />
+      <entry key="H1" value="206.7880800027649" />
+      <entry key="H2" value="317.03295832354803" />
+      <entry key="H4" value="404.87038739832246" />
+      <entry key="D1" value="504.4131704171965" />
+      <entry key="W1" value="524.5456782936183" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.350454830136824E-126" />
+      <entry key="MS500" value="7.485664902298961E-26" />
+      <entry key="S2" value="5.230673299810259E-7" />
+      <entry key="S5" value="0.003072023486141707" />
+      <entry key="S10" value="0.055580089873119305" />
+      <entry key="S30" value="0.5546077618921209" />
+      <entry key="S60" value="1.7688460735097276" />
+      <entry key="M2" value="4.040368942106215" />
+      <entry key="M5" value="9.213660816495237" />
+      <entry key="M10" value="15.846839295972876" />
+      <entry key="M15" value="21.311767802191905" />
+      <entry key="M30" value="33.85552805815293" />
+      <entry key="H1" value="49.158639683509044" />
+      <entry key="H2" value="63.34836465289368" />
+      <entry key="H4" value="73.58057669760717" />
+      <entry key="D1" value="84.49363476324076" />
+      <entry key="W1" value="86.63458672092365" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8827031757300502" />
+      <entry key="MS500" value="1.0201115000082777" />
+      <entry key="S2" value="1.531223465776961" />
+      <entry key="S5" value="2.4258142196140686" />
+      <entry key="S10" value="3.837415611667771" />
+      <entry key="S30" value="7.359098918191518" />
+      <entry key="S60" value="10.971553099964618" />
+      <entry key="M2" value="16.73429991150715" />
+      <entry key="M5" value="30.425142933136108" />
+      <entry key="M10" value="51.58877736470805" />
+      <entry key="M15" value="73.92897739425958" />
+      <entry key="M30" value="143.04708201183035" />
+      <entry key="H1" value="255.908725122454" />
+      <entry key="H2" value="380.35439665769223" />
+      <entry key="H4" value="478.43444008179813" />
+      <entry key="D1" value="588.9034838707015" />
+      <entry key="W1" value="611.1797743063803" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3FQyUZXwTWdfYW5xgFRASgJjPpQ" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="67495d4b-679f-4ccf-92a9-75f1eec5dacc" name="Changes" comment="" />
+      <created>1782021603642</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782021603642</updated>
+      <workItem from="1782021604728" duration="10245000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
